@@ -42,24 +42,19 @@ The best chili con carne so far. First made 31 December 2026.
 - Salt, to taste
 - A squeeze of lime, or 1 tsp vinegar
 
-### Optional
-
-- 1 bell pepper or jalapeño, diced
-- A small square of dark chocolate, or 1 tsp cocoa
-
 ## Method
 
-1. **Prep (5 min).** Dice the onion and pepper and mince the garlic. Drain and rinse the beans. Measure the spices into one small bowl so they go in together.
+1. **Prep (5 min).** Dice the onion and mince the garlic. Drain and rinse the beans. Measure the spices into one small bowl so they go in together.
 
 2. **Brown the beef (6 to 8 min).** Heat a heavy pot over medium-high with a little oil. Add the beef, press it flat, and leave it alone for 2 to 3 minutes so it gets a real crust. Then break it up and cook until no pink is left. Season with ½ tsp salt. If there is a lot of fat, spoon some off but leave about a tablespoon.
 
-3. **Soften the veg (5 min).** Turn down to medium. Add the onion and pepper and cook until soft and starting to turn golden. Add the garlic for the last 30 seconds.
+3. **Soften the onion (5 min).** Turn down to medium. Add the onion and cook until soft and starting to turn golden. Add the garlic for the last 30 seconds.
 
 4. **Bloom the spices (1 min).** Add the tomato paste and all the spices. Stir constantly for about a minute until it smells toasty and the paste darkens. Do not let it catch. Add a splash of stock if it sticks.
 
 5. **Deglaze and simmer (30 to 45 min).** Pour in the stock and scrape up the brown bits from the bottom. Add the diced tomatoes with their juice. Bring to a boil, then drop to low. Simmer with the lid half on, stirring every 10 minutes. Add a splash of water if it gets too thick.
 
-6. **Add the beans (10 to 15 min).** Stir in the beans, plus the chocolate or cocoa if using. Simmer uncovered until it is as thick as you like.
+6. **Add the beans (10 to 15 min).** Stir in the beans. Simmer uncovered until it is as thick as you like.
 
 7. **Add the spinach (2 to 3 min).** Stir in the fresh spinach right at the end, just until it wilts.
 
